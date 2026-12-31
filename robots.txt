@@ -1,0 +1,2 @@
+# Sitemap discovery
+Sitemap: https://reelbeautiful.com/sitemap.xml
