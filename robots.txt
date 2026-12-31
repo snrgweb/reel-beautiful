@@ -1,2 +1,4 @@
-# Sitemap discovery
+User-agent: *
+Allow: /
+
 Sitemap: https://reelbeautiful.com/sitemap.xml

@@ -1,0 +1,28 @@
+name: SEO regression check
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'CNAME'
+      - 'robots.txt'
+      - 'sitemap.xml'
+      - '.github/seo_check.py'
+      - '.github/workflows/seo-check.yml'
+  pull_request:
+    paths:
+      - '**.html'
+      - 'CNAME'
+      - 'robots.txt'
+      - 'sitemap.xml'
+      - '.github/seo_check.py'
+      - '.github/workflows/seo-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/seo_check.py

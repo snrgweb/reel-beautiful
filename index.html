@@ -9,318 +9,341 @@
     <title>Reel Beautiful — Latest Entertainment News, Info & Services</title>
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://reelbeautiful.com/#organization",
+      "name": "Reel Beautiful",
+      "alternateName": [
+        "Reel Beautiful by ISR & Chandani",
+        "ISR & Chandani"
+      ],
+      "url": "https://reelbeautiful.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://reelbeautiful.com/images/IMG_3985.webp",
+        "width": 1200,
+        "height": 630
+      },
+      "description": "Reel Beautiful is a transformation engine founded by Global Power couple Inder Singh Randhawa (ISR) and Chandani. Operating at the elite intersection of high-stakes entertainment production and high-end aesthetic excellence. Productions include collaborations with T-Series, Sony Music, Universal Music, Zee Music Co, Viacom18, National Award winning actor Rajkummar Rao, and appearances at the Grammy Awards.",
+      "foundingDate": "2020",
+      "founders": [
         {
-          "@type": "Organization",
-          "@id": "https://reelbeautiful.com/#organization",
-          "name": "Reel Beautiful",
-          "alternateName": ["Reel Beautiful by ISR & Chandani", "ISR & Chandani"],
-          "url": "https://reelbeautiful.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://reelbeautiful.com/images/IMG_3985.webp",
-            "width": 1200,
-            "height": 630
-          },
-          "description": "Reel Beautiful is a transformation engine founded by Global Power couple Inder Singh Randhawa (ISR) and Chandani. Operating at the elite intersection of high-stakes entertainment production and high-end aesthetic excellence. Productions include collaborations with T-Series, Sony Music, Universal Music, Zee Music Co, Viacom18, National Award winning actor Rajkummar Rao, and appearances at the Grammy Awards.",
-          "foundingDate": "2020",
-          "founders": [
-            {
-              "@type": "Person",
-              "@id": "https://reelbeautiful.com/#isr",
-              "name": "Inder Singh Randhawa",
-              "alternateName": "ISR",
-              "jobTitle": "Music Producer, Founder",
-              "affiliation": {"@id": "https://reelbeautiful.com/#organization"},
-              "sameAs": ["https://instagram.com/reelbeautiful.official"]
-            },
-            {
-              "@type": "Person",
-              "@id": "https://reelbeautiful.com/#chandani",
-              "name": "Chandani",
-              "jobTitle": "Co-Founder, Aesthetic Excellence Director",
-              "affiliation": {"@id": "https://reelbeautiful.com/#organization"},
-              "sameAs": ["https://instagram.com/reelbeautiful.official"]
-            }
-          ],
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Houston",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          },
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "email": "reelbeautiful.official@gmail.com",
-            "contactType": "customer service",
-            "availableLanguage": ["English", "Hindi", "Punjabi"]
+          "@type": "Person",
+          "@id": "https://reelbeautiful.com/#isr",
+          "name": "Inder Singh Randhawa",
+          "alternateName": "ISR",
+          "jobTitle": "Music Producer, Founder",
+          "affiliation": {
+            "@id": "https://reelbeautiful.com/#organization"
           },
           "sameAs": [
-            "https://instagram.com/reelbeautiful.official",
-            "https://timesofindia.indiatimes.com/entertainment/the-inspiring-journey-of-us-power-couple-isr-and-chandani-in-the-music-industry/amp_articleshow/113553364.cms",
-            "https://abc13.com/amp/post/visions-bridging-cultures-through-music-/2066900/"
-          ],
-          "knowsAbout": [
-            "Music Production",
-            "Video Production",
-            "Bollywood Music",
-            "Entertainment Industry",
-            "Aesthetic Medicine",
-            "Beauty Consulting",
-            "Label Pitching",
-            "Songwriting",
-            "Creative Direction"
-          ],
-          "award": "City of Houston Recognition for Cultural Excellence",
-          "areaServed": {
-            "@type": "Place",
-            "name": "Global"
-          },
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Reel Beautiful Services",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Music & Video Production",
-                  "description": "Full-scale music and video production from concept to color grade. Creative strategy, songwriting, composition, and strategic label pitching with international promotion.",
-                  "provider": {"@id": "https://reelbeautiful.com/#organization"}
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Aesthetic Excellence Consulting",
-                  "description": "Strategic aesthetic consultations, tailored treatment planning, access to premier medical aesthetic treatments, and red-carpet ready beauty goal-setting.",
-                  "provider": {"@id": "https://reelbeautiful.com/#organization"}
-                }
-              }
-            ]
-          }
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://reelbeautiful.com/#website",
-          "url": "https://reelbeautiful.com",
-          "name": "Reel Beautiful — Latest Entertainment News, Info & Services",
-          "description": "Founded by Global Power couple Inder Singh Randhawa (ISR) and Chandani. Operating at the elite intersection of high-stakes entertainment and high-end aesthetics.",
-          "publisher": {"@id": "https://reelbeautiful.com/#organization"},
-          "inLanguage": "en-US",
-          "potentialAction": {
-            "@type": "SearchAction",
-            "target": {
-              "@type": "EntryPoint",
-              "urlTemplate": "https://reelbeautiful.com/?q={search_term_string}"
-            },
-            "query-input": "required name=search_term_string"
-          }
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://reelbeautiful.com/#webpage",
-          "url": "https://reelbeautiful.com",
-          "name": "Reel Beautiful — Latest Entertainment News, Info & Services",
-          "description": "Reel Beautiful — Latest entertainment news, info and services. Inside access and exclusive interviews with artists, athletes, and entertainers.",
-          "isPartOf": {"@id": "https://reelbeautiful.com/#website"},
-          "about": {"@id": "https://reelbeautiful.com/#organization"},
-          "breadcrumb": {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://reelbeautiful.com"
-              }
-            ]
-          }
-        },
-        {
-          "@type": "ItemList",
-          "name": "Reel People, Real Talk — Conversations with Excellence",
-          "description": "Interviews by Reel Beautiful with artists, athletes, and entertainers about beauty, craft, and their journeys.",
-          "url": "https://reelbeautiful.com/#interviews",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "item": {
-                "@type": "Interview",
-                "name": "Jyotica Tangri — Reel Beautiful Interview",
-                "url": "https://reelbeautiful.com/#interviews",
-                "about": {
-                  "@type": "Person",
-                  "name": "Jyotica Tangri",
-                  "jobTitle": "Singer",
-                  "knowsAbout": ["Bollywood Music", "Playback Singing", "Songwriting"],
-                  "description": "Bollywood playback singer known for Pallo Latke, O Meri Laila, Mungda, Gallan Kardi and over 100 songs."
-                },
-                "publisher": {"@id": "https://reelbeautiful.com/#organization"}
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "item": {
-                "@type": "Interview",
-                "name": "Manpreet Toor — Reel Beautiful Interview",
-                "url": "https://reelbeautiful.com/#interviews",
-                "about": {
-                  "@type": "Person",
-                  "name": "Manpreet Toor",
-                  "jobTitle": "Dancer",
-                  "description": "Professional dancer and content creator known for Bollywood music video choreography and YouTube productions."
-                },
-                "publisher": {"@id": "https://reelbeautiful.com/#organization"}
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "item": {
-                "@type": "Interview",
-                "name": "Tris Dhaliwal — Reel Beautiful Interview",
-                "url": "https://reelbeautiful.com/#interviews",
-                "about": {
-                  "@type": "Person",
-                  "name": "Tris Dhaliwal",
-                  "jobTitle": "Actor / Model",
-                  "description": "Actor and model known for working with Diljit Dosanjh including Proper Patola."
-                },
-                "publisher": {"@id": "https://reelbeautiful.com/#organization"}
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 4,
-              "item": {
-                "@type": "Interview",
-                "name": "Nonito Donaire — Reel Beautiful Interview",
-                "url": "https://reelbeautiful.com/#interviews",
-                "about": {
-                  "@type": "Person",
-                  "name": "Nonito Donaire",
-                  "jobTitle": "Boxing World Champion",
-                  "description": "Multiple-division world boxing champion and philanthropist focused on environmental sustainability."
-                },
-                "publisher": {"@id": "https://reelbeautiful.com/#organization"}
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 5,
-              "item": {
-                "@type": "Interview",
-                "name": "Monica Gill — Reel Beautiful Interview",
-                "url": "https://reelbeautiful.com/#interviews",
-                "about": {
-                  "@type": "Person",
-                  "name": "Monica Gill",
-                  "jobTitle": "Actress",
-                  "description": "Actress known for Ucha Dar Babe Nanak Da and Punjabi film and television productions."
-                },
-                "publisher": {"@id": "https://reelbeautiful.com/#organization"}
-              }
-            }
+            "https://instagram.com/reelbeautiful.official"
           ]
         },
         {
-          "@type": "MusicGroup",
-          "@id": "https://reelbeautiful.com/#musicgroup",
-          "name": "ISR — Inder Singh Randhawa",
-          "url": "https://reelbeautiful.com",
-          "member": {
-            "@type": "Person",
-            "name": "Inder Singh Randhawa",
-            "alternateName": "ISR"
+          "@type": "Person",
+          "@id": "https://reelbeautiful.com/#chandani",
+          "name": "Chandani",
+          "jobTitle": "Co-Founder, Aesthetic Excellence Director",
+          "affiliation": {
+            "@id": "https://reelbeautiful.com/#organization"
           },
-          "genre": ["Bollywood", "Punjabi", "World Music", "Remix"],
-          "recordLabel": ["T-Series", "Sony Music", "Universal Music", "Zee Music Co", "Viacom18"],
-          "sameAs": ["https://instagram.com/reelbeautiful.official"]
-        },
-        {
-          "@type": "MediaObject",
-          "name": "O Maahi Remix by Sandeep Sulhan & ISR — Dunki",
-          "url": "https://youtu.be/u2d6y1_dJU4",
-          "embedUrl": "https://www.youtube.com/embed/u2d6y1_dJU4",
-          "thumbnailUrl": "https://img.youtube.com/vi/u2d6y1_dJU4/maxresdefault.jpg",
-          "description": "O Maahi Remix from the Rajkumar Hirani film Dunki, produced by Rajkumar Hirani and Gauri Khan. Music by Pritam. Singer: Arijit Singh. Remixed by Sandeep Sulhan & ISR (Inder Singh Randhawa). Released on T-Series.",
-          "creator": [
-            {"@type": "Person", "name": "Inder Singh Randhawa", "alternateName": "ISR"},
-            {"@type": "Person", "name": "Sandeep Sulhan"}
-          ],
-          "productionCompany": {"@id": "https://reelbeautiful.com/#organization"},
-          "associatedMedia": {
-            "@type": "Movie",
-            "name": "Dunki",
-            "director": {"@type": "Person", "name": "Rajkumar Hirani"}
-          }
-        },
-        {
-          "@type": "NewsArticle",
-          "headline": "The Inspiring Journey of US Power Couple ISR and Chandani in the Music Industry",
-          "url": "https://timesofindia.indiatimes.com/entertainment/the-inspiring-journey-of-us-power-couple-isr-and-chandani-in-the-music-industry/amp_articleshow/113553364.cms",
-          "publisher": {
-            "@type": "NewsMediaOrganization",
-            "name": "Times of India"
-          },
-          "about": {"@id": "https://reelbeautiful.com/#organization"}
-        },
-        {
-          "@type": "NewsArticle",
-          "headline": "Visions: Bridging Cultures Through Music",
-          "url": "https://abc13.com/amp/post/visions-bridging-cultures-through-music-/2066900/",
-          "publisher": {
-            "@type": "NewsMediaOrganization",
-            "name": "ABC 13 Houston"
-          },
-          "about": {"@id": "https://reelbeautiful.com/#organization"}
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is Reel Beautiful?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Reel Beautiful is an elite entertainment production and aesthetic excellence company founded by global power couple Inder Singh Randhawa (ISR) and Chandani, headquartered in Houston, Texas. It operates at the intersection of high-stakes music and video production and high-end beauty consulting."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What services does Reel Beautiful offer?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Reel Beautiful offers two core services: (1) The Reel World — full-scale music and video production, creative strategy, songwriting, and global label pitching with partners including T-Series, Sony Music, and Universal Music; (2) Aesthetic Excellence — strategic beauty consultations, tailored treatment planning, and red-carpet ready beauty goal-setting."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Who founded Reel Beautiful?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Reel Beautiful was founded by Inder Singh Randhawa (known as ISR) and Chandani, a global power couple who have worked with major labels including T-Series, Sony Music, Universal Music, Zee Music Co, and Viacom18, and attended the Grammy Awards red carpet."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How can I contact Reel Beautiful?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "You can contact Reel Beautiful by email at reelbeautiful.official@gmail.com or on Instagram at @reelbeautiful.official."
-              }
-            }
+          "sameAs": [
+            "https://instagram.com/reelbeautiful.official"
           ]
         }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "reelbeautiful.official@gmail.com",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Hindi",
+          "Punjabi"
+        ]
+      },
+      "sameAs": [
+        "https://instagram.com/reelbeautiful.official",
+        "https://timesofindia.indiatimes.com/entertainment/the-inspiring-journey-of-us-power-couple-isr-and-chandani-in-the-music-industry/amp_articleshow/113553364.cms",
+        "https://abc13.com/amp/post/visions-bridging-cultures-through-music-/2066900/"
+      ],
+      "knowsAbout": [
+        "Music Production",
+        "Video Production",
+        "Bollywood Music",
+        "Entertainment Industry",
+        "Aesthetic Medicine",
+        "Beauty Consulting",
+        "Label Pitching",
+        "Songwriting",
+        "Creative Direction"
+      ],
+      "award": "City of Houston Recognition for Cultural Excellence",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Global"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Reel Beautiful Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Music & Video Production",
+              "description": "Full-scale music and video production from concept to color grade. Creative strategy, songwriting, composition, and strategic label pitching with international promotion.",
+              "provider": {
+                "@id": "https://reelbeautiful.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Aesthetic Excellence Consulting",
+              "description": "Strategic aesthetic consultations, tailored treatment planning, access to premier medical aesthetic treatments, and red-carpet ready beauty goal-setting.",
+              "provider": {
+                "@id": "https://reelbeautiful.com/#organization"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://reelbeautiful.com/#website",
+      "url": "https://reelbeautiful.com",
+      "name": "Reel Beautiful — Latest Entertainment News, Info & Services",
+      "description": "Founded by Global Power couple Inder Singh Randhawa (ISR) and Chandani. Operating at the elite intersection of high-stakes entertainment and high-end aesthetics.",
+      "publisher": {
+        "@id": "https://reelbeautiful.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://reelbeautiful.com/#webpage",
+      "url": "https://reelbeautiful.com",
+      "name": "Reel Beautiful — Latest Entertainment News, Info & Services",
+      "description": "Reel Beautiful — Latest entertainment news, info and services. Inside access and exclusive interviews with artists, athletes, and entertainers.",
+      "isPartOf": {
+        "@id": "https://reelbeautiful.com/#website"
+      },
+      "about": {
+        "@id": "https://reelbeautiful.com/#organization"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://reelbeautiful.com"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Reel People, Real Talk — Conversations with Excellence",
+      "description": "Interviews by Reel Beautiful with artists, athletes, and entertainers about beauty, craft, and their journeys.",
+      "url": "https://reelbeautiful.com/#interviews",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Interview",
+            "name": "Jyotica Tangri — Reel Beautiful Interview",
+            "url": "https://reelbeautiful.com/#interviews",
+            "about": {
+              "@type": "Person",
+              "name": "Jyotica Tangri",
+              "jobTitle": "Singer",
+              "knowsAbout": [
+                "Bollywood Music",
+                "Playback Singing",
+                "Songwriting"
+              ],
+              "description": "Bollywood playback singer known for Pallo Latke, O Meri Laila, Mungda, Gallan Kardi and over 100 songs."
+            },
+            "publisher": {
+              "@id": "https://reelbeautiful.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Interview",
+            "name": "Manpreet Toor — Reel Beautiful Interview",
+            "url": "https://reelbeautiful.com/#interviews",
+            "about": {
+              "@type": "Person",
+              "name": "Manpreet Toor",
+              "jobTitle": "Dancer",
+              "description": "Professional dancer and content creator known for Bollywood music video choreography and YouTube productions."
+            },
+            "publisher": {
+              "@id": "https://reelbeautiful.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Interview",
+            "name": "Tris Dhaliwal — Reel Beautiful Interview",
+            "url": "https://reelbeautiful.com/#interviews",
+            "about": {
+              "@type": "Person",
+              "name": "Tris Dhaliwal",
+              "jobTitle": "Actor / Model",
+              "description": "Actor and model known for working with Diljit Dosanjh including Proper Patola."
+            },
+            "publisher": {
+              "@id": "https://reelbeautiful.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Interview",
+            "name": "Nonito Donaire — Reel Beautiful Interview",
+            "url": "https://reelbeautiful.com/#interviews",
+            "about": {
+              "@type": "Person",
+              "name": "Nonito Donaire",
+              "jobTitle": "Boxing World Champion",
+              "description": "Multiple-division world boxing champion and philanthropist focused on environmental sustainability."
+            },
+            "publisher": {
+              "@id": "https://reelbeautiful.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Interview",
+            "name": "Monica Gill — Reel Beautiful Interview",
+            "url": "https://reelbeautiful.com/#interviews",
+            "about": {
+              "@type": "Person",
+              "name": "Monica Gill",
+              "jobTitle": "Actress",
+              "description": "Actress known for Ucha Dar Babe Nanak Da and Punjabi film and television productions."
+            },
+            "publisher": {
+              "@id": "https://reelbeautiful.com/#organization"
+            }
+          }
+        }
       ]
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://reelbeautiful.com/#musicgroup",
+      "name": "ISR — Inder Singh Randhawa",
+      "url": "https://reelbeautiful.com",
+      "member": {
+        "@type": "Person",
+        "name": "Inder Singh Randhawa",
+        "alternateName": "ISR"
+      },
+      "genre": [
+        "Bollywood",
+        "Punjabi",
+        "World Music",
+        "Remix"
+      ],
+      "recordLabel": [
+        "T-Series",
+        "Sony Music",
+        "Universal Music",
+        "Zee Music Co",
+        "Viacom18"
+      ],
+      "sameAs": [
+        "https://instagram.com/reelbeautiful.official"
+      ]
+    },
+    {
+      "@type": "MediaObject",
+      "name": "O Maahi Remix by Sandeep Sulhan & ISR — Dunki",
+      "url": "https://youtu.be/u2d6y1_dJU4",
+      "embedUrl": "https://www.youtube.com/embed/u2d6y1_dJU4",
+      "thumbnailUrl": "https://img.youtube.com/vi/u2d6y1_dJU4/maxresdefault.jpg",
+      "description": "O Maahi Remix from the Rajkumar Hirani film Dunki, produced by Rajkumar Hirani and Gauri Khan. Music by Pritam. Singer: Arijit Singh. Remixed by Sandeep Sulhan & ISR (Inder Singh Randhawa). Released on T-Series.",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Inder Singh Randhawa",
+          "alternateName": "ISR"
+        },
+        {
+          "@type": "Person",
+          "name": "Sandeep Sulhan"
+        }
+      ],
+      "productionCompany": {
+        "@id": "https://reelbeautiful.com/#organization"
+      },
+      "associatedMedia": {
+        "@type": "Movie",
+        "name": "Dunki",
+        "director": {
+          "@type": "Person",
+          "name": "Rajkumar Hirani"
+        }
+      }
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "The Inspiring Journey of US Power Couple ISR and Chandani in the Music Industry",
+      "url": "https://timesofindia.indiatimes.com/entertainment/the-inspiring-journey-of-us-power-couple-isr-and-chandani-in-the-music-industry/amp_articleshow/113553364.cms",
+      "publisher": {
+        "@type": "NewsMediaOrganization",
+        "name": "Times of India"
+      },
+      "about": {
+        "@id": "https://reelbeautiful.com/#organization"
+      }
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "Visions: Bridging Cultures Through Music",
+      "url": "https://abc13.com/amp/post/visions-bridging-cultures-through-music-/2066900/",
+      "publisher": {
+        "@type": "NewsMediaOrganization",
+        "name": "ABC 13 Houston"
+      },
+      "about": {
+        "@id": "https://reelbeautiful.com/#organization"
+      }
     }
-    </script>
+  ]
+}
+</script>
     <meta name="description" content="Reel Beautiful — Latest entertainment news, info and services. Inside access and exclusive interviews with artists, athletes, and entertainers.">
     
     <!-- Preconnect for performance -->
